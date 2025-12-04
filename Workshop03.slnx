@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Workshop03.Data/Workshop03.Data.csproj" />
+  <Project Path="Workshop03/Workshop03.csproj" />
+</Solution>

@@ -1,0 +1,10 @@
+﻿global using Workshop03.Data.Services;
+global using Travel_Experts_App;
+global using System.Drawing.Drawing2D;
+global using Workshop03.Data.Data.DTO;
+global using Workshop03.Data.Services.Interface;
+global using Workshop03.Utils;
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.Data.SqlClient;
+global using System.Text.RegularExpressions;
+global using System.Globalization;
